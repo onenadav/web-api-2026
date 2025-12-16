@@ -12,7 +12,7 @@ router.put('/:id',(req,res)=>{});//טיפול בבקשות put לנתיב /produ
 router.delete('/:id',(req,res)=>{});//טיפול בבקשות delete לנתיב /product/:id מחיקת מוצר לפי מזהה
 
 app.use('/',router);//רישום הראוטר באפליקציה תחת הנתיב /product
-
+   
 //http://localhost:5050/product
 
 module.exports=app;//ייצוא האפליקציה החוצה לשימוש בקבצים אחרים
